@@ -1,0 +1,10 @@
+{
+  "skillName": "script-plugin",
+  "version": "0.34.0",
+  "timestamp": "2026-12-01T17:34:29.659Z",
+  "files": {
+    "SKILL.functions.md": "32cb283c0651d030a7cbe10daec4b4e1f463aa4430cb61f38ff2af2450d45bd7",
+    "SKILL.md": "dc8ad1f2d8c724488c77e6a4d79e3db88d3f7e100d705eb67afcd00c27544847",
+    "SKILL.template.md": "39a07e5f7a30aad693ef7268327f338544c8ad8f2377cd1743c86886b6acbbd6"
+  }
+}
