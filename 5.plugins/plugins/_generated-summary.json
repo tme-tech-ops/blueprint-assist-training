@@ -1,0 +1,110 @@
+[
+ {
+  "name": "Ansible",
+  "package": "ansible-plugin",
+  "version": "4.2.3.3",
+  "executor": "central_deployment_agent",
+  "node_types": 2,
+  "data_types": 1,
+  "relationships": 3,
+  "workflows": 2,
+  "runtime_properties": 31,
+  "source_available": true
+ },
+ {
+  "name": "Entrust Certificate",
+  "package": "entrust-certificate-plugin",
+  "version": "1.0.0.1",
+  "executor": "central_deployment_agent",
+  "node_types": 1,
+  "data_types": 5,
+  "relationships": 0,
+  "workflows": 1,
+  "runtime_properties": 10,
+  "source_available": true
+ },
+ {
+  "name": "Fabric",
+  "package": "fabric-plugin",
+  "version": "3.4.5.2",
+  "executor": "central_deployment_agent",
+  "node_types": 0,
+  "data_types": 0,
+  "relationships": 0,
+  "workflows": 0,
+  "runtime_properties": 0,
+  "source_available": true
+ },
+ {
+  "name": "Helm",
+  "package": "helm-plugin",
+  "version": "1.4.4.0",
+  "executor": "central_deployment_agent",
+  "node_types": 4,
+  "data_types": 33,
+  "relationships": 2,
+  "workflows": 2,
+  "runtime_properties": 13,
+  "source_available": true
+ },
+ {
+  "name": "Infoblox DDI",
+  "package": "infoblox-ddi-plugin",
+  "version": "1.0.0.2",
+  "executor": "central_deployment_agent",
+  "node_types": 9,
+  "data_types": 1,
+  "relationships": 0,
+  "workflows": 0,
+  "runtime_properties": 35,
+  "source_available": true
+ },
+ {
+  "name": "Kubernetes",
+  "package": "kubernetes-plugin",
+  "version": "3.4.3.5",
+  "executor": "central_deployment_agent",
+  "node_types": 31,
+  "data_types": 21,
+  "relationships": 1,
+  "workflows": 2,
+  "runtime_properties": 9,
+  "source_available": true
+ },
+ {
+  "name": "Terraform",
+  "package": "terraform-plugin",
+  "version": "1.2.4.2",
+  "executor": "central_deployment_agent",
+  "node_types": 2,
+  "data_types": 12,
+  "relationships": 1,
+  "workflows": 7,
+  "runtime_properties": 23,
+  "source_available": true
+ },
+ {
+  "name": "Utilities",
+  "package": "utilities-plugin",
+  "version": "3.2.6.1",
+  "executor": "central_deployment_agent",
+  "node_types": 13,
+  "data_types": 5,
+  "relationships": 2,
+  "workflows": 26,
+  "runtime_properties": 28,
+  "source_available": true
+ },
+ {
+  "name": "vSphere",
+  "package": "vsphere-plugin",
+  "version": "3.3.5.0",
+  "executor": "central_deployment_agent",
+  "node_types": 28,
+  "data_types": 15,
+  "relationships": 27,
+  "workflows": 0,
+  "runtime_properties": 89,
+  "source_available": true
+ }
+]

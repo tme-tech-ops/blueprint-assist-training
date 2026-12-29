@@ -1,0 +1,9 @@
+{
+  "skillName": "blueprint-agent-setup",
+  "version": "0.35.0",
+  "timestamp": "2026-12-29T15:11:52.813Z",
+  "files": {
+    "references/agent-guide.md": "4c917911d3a52e33bcef47c18dfe67dbed6e0b3d64fb9041c57f9de8c5c79053",
+    "SKILL.md": "6a98a6b944dc48b99cd1e3c1340fec49795624f5bd77846e9474d4fc0f23e63c"
+  }
+}

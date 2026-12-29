@@ -1,0 +1,33 @@
+{
+  "skillName": "dap",
+  "version": "0.35.0",
+  "timestamp": "2026-12-29T15:11:52.823Z",
+  "files": {
+    "references/artifact-wrapping.md": "fa82ef65e42febefcd0b8e0f20e527c6ab2370163668514e7ec9ba47337f8b9d",
+    "references/blueprint-examples.md": "24159ed9daee76798d7fd7505ab5e7a2de6a0b356e390966bfc15fbaa84edd68",
+    "references/blueprint_rules_changelog.md": "259ce6039bc4d198f8781b557744cdbb4d7b6ef5c282e2979931df57453d27da",
+    "references/cli-commands.md": "cf59a321d7473aeab2f31dc2349164e25360e9ecb57a433bdeee09adbc751a1e",
+    "references/customer-patterns.md": "2ca7f00090a7ee0b894ae7c0759616070f409efcfef37dbc0a300201dd4f5125",
+    "references/faq.md": "c8510a2c755895c66c8cdce5b3bdd180af9d5464d87e5fa011edfd5a2c8947e6",
+    "references/functions-reference.md": "43d0e105db2b96aa36b925462ef848e9205a223d22aefb8956c175d0f4b77015",
+    "references/github-context.md": "58efd5ddd78e8365ac149908b64d7a9e5b404cbe79bc9e0fb3a63d00e2e34081",
+    "references/guides.md": "3da86ab97a5975528b2b4e296d7cc997e62f37253e504de28f55ca7cc56049a9",
+    "references/input-reference.md": "038e185d1347e8adae5d6229804641d8c03f712e01079044cc30c4cf20685794",
+    "references/migration-guide.md": "857af99b6cde226d14a0f2484cb2ea72c9ead5d3502087fc475bbcf41e018afa",
+    "references/monitor.md": "b4e3306667b65b6af27d321d5d71308103d977a265fc0bb283a760f15dabc5e9",
+    "references/onboarding-blueprints.md": "56b2f0943e73bbfd7085f9a2739fe4f0647144342317c376cb819cb1f34694dc",
+    "references/onboarding-deployments.md": "0fe7b993f29a10c58b8dcca97349f16f8bd7e6336a7921af8ad31fe86742f8ec",
+    "references/onboarding-plugins.md": "0f56e57ffa7b3da537dbd6fd8e3ee0efb7ee27cb500e704fbbae0a10160f6622",
+    "references/onboarding-secrets.md": "604cd2eaf7d6bc6bf4e992faef39d5aba71044fe297313af330dc6679a6f0cbd",
+    "references/onboarding-setup.md": "8e77afb98b827399f9eeb7881d8da551ebf4495ef925fc225d18e31d15c0a1da",
+    "references/plugin-troubleshooting.md": "2a2df3c77f646f23c449b1eefefda8d7f53e44f9efb80e2719587897ab281c3f",
+    "references/troubleshooting.md": "58a827685e5fee21273924dbbd1aa67ede7cdbf3066477f86c95650292f96b3e",
+    "SKILL.functions.md": "d33c3b7f0ce9c3b185724df3cabccf39770544ccb56e66a429a72c6577ad1d60",
+    "SKILL.md": "44dd3b82f699c309dc045a3f45aa304643eeff3f3c3b6c9e90329cd7bad37843",
+    "SKILL.template.md": "b13577c212e94c244eb362dd86398dfb79620b3cfe69df3d3b7e893078e3eb76",
+    "src/__tests__/customer-patterns-content.test.ts": "7b2adf5be613fb873d1349a9b3d97bf82594fb6084719adef9151617364cc5ef",
+    "src/__tests__/nativeedge-routing.test.ts": "46543d043a8938e844c880faa7ef38b61b58fc20badb9c5a034de07c75e83b92",
+    "src/__tests__/references-exist.test.ts": "9b05f9e52faf44b55bf9c69dcf01ed34c5b03e7d96670c1215bdb66fd6b9a5a7",
+    "src/__tests__/skill-content.test.ts": "9df2dcaa4af3c3d46ed733017fc7baa0bb4c42ad63f80040c71ec32f4a7cc466"
+  }
+}
